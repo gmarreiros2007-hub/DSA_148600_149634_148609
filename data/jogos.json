@@ -1,0 +1,6 @@
+[
+    {"id": "adivinha", "descricao": "Descobre o valor secreto entre 1 e 100", "modulo": "adivinha"},
+    {"id": "ppt", "descricao": "Vence o computador em 3 rondas", "modulo": "ppt"},
+    {"id": "forca", "descricao": "Descobre a palavra escondida", "modulo": "forca"},
+    {"id": "galo", "descricao": "Completa uma linha antes do computador", "modulo": "galo"}
+]
